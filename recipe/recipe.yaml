@@ -33,6 +33,7 @@ requirements:
     - numpy >=2.1
   run_constraints:
     - matplotlib-base >=3.3
+    - imagecodecs >=2026.8.16
     # zarr3 will now raise a value error
     # those that need tifffile+zarr3 can
     # install the corrrect combination
