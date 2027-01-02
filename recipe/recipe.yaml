@@ -32,7 +32,7 @@ requirements:
     - python >=${{ python_min }}
     - numpy >=2.1
   run_constraints:
-    - imagecodecs >=2026.8.16
+    - imagecodecs >=2027.1.1
     - matplotlib-base >=3.3
     # zarr3 will now raise a value error
     # those that need tifffile+zarr3 can
@@ -62,7 +62,7 @@ about:
   summary: Read and write TIFF files
   license: BSD-3-Clause
   license_file: LICENSE
-  homepage: https://www.cgohlke.com
+  homepage: https://github.com/cgohlke/tifffile
   documentation: https://www.cgohlke.com/docs/tifffile/
 
 extra:
